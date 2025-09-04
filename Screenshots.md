@@ -1,1 +1,1 @@
-![Dashboard Übersicht](./dokumentation/wiki images/Dashboard.png)
+![Dashboard Übersicht](./dokumentation/wiki-images/Dashboard.png)
