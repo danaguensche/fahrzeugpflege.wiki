@@ -1,0 +1,1 @@
+Ich habe einen neuen Branch 'Test' erstellt, dieser ist dazu da, um Änderungen/Features zu committen, die nicht direkt auf den Public-Server gehen sollen. Um die Änderungen auf den Public-Server zu bringen, muss 'Test' mit dem Main-Branch gemerged werden und auf dem Server gepullt werden.
