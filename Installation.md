@@ -19,9 +19,6 @@
 
 3. **Projekt klonen oder herunterladen:**  
    - Repository klonen:  
-     ```bash
-     git clone https://dac-gitea01.bbw-hof.de/dana.guensche/fahrzeugpflege-laravel-vue.git
-     ```  
    - Oder Projekt als ZIP herunterladen und entpacken.
 
 4. **Abhängigkeiten installieren:**  
